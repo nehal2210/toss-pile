@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nehal2210.github.io/toss-pile/sitemap.xml
